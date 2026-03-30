@@ -1,5 +1,3 @@
-# Flint
-
 **Session firewall for MCP-connected agents.**
 
 Flint is an open-source security tool that gives you Kubernetes-level access control over AI agent tool usage and detects dangerous multistep behavior across a session - even when every individual call is authorized.
