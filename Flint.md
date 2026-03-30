@@ -22,7 +22,7 @@ Flint operates at two layers:
 
 The two layers feed each other. RBAC defines what's expected. The behavior engine catches when expected permissions are used in dangerous ways.
 
-## Build journal
+## Build journal (WIP)
 
 | # | Page | What it covers |
 |---|------|---------------|
